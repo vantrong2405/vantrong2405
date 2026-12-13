@@ -2,8 +2,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=21&amp;duration=2300&amp;pause=1900&amp;color=0F766E&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=40&amp;lines=%E2%9D%AF+Building+Rails+APIs+for+clients+in+Japan;%E2%9D%AF+Syncing+data+with+Sidekiq+and+Redis;%E2%9D%AF+Tuning+PostgreSQL+queries" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=21&amp;duration=2300&amp;pause=1900&amp;color=5EEAD4&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=40&amp;lines=%E2%9D%AF+Building+Rails+APIs+for+clients+in+Japan;%E2%9D%AF+Syncing+data+with+Sidekiq+and+Redis;%E2%9D%AF+Tuning+PostgreSQL+queries" width="510" alt="Building Rails APIs for clients in Japan, running Sidekiq jobs and tuning PostgreSQL queries" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=21&amp;duration=2300&amp;pause=1900&amp;color=0F766E&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=40&amp;lines=%E2%9D%AF+Building+REST+APIs+with+Rails;%E2%9D%AF+Running+background+jobs+with+Sidekiq;%E2%9D%AF+Tuning+PostgreSQL+queries" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=21&amp;duration=2300&amp;pause=1900&amp;color=5EEAD4&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=40&amp;lines=%E2%9D%AF+Building+REST+APIs+with+Rails;%E2%9D%AF+Running+background+jobs+with+Sidekiq;%E2%9D%AF+Tuning+PostgreSQL+queries" width="510" alt="Building REST APIs with Rails, running Sidekiq jobs and tuning PostgreSQL queries" />
   </picture>
 </p>
 
@@ -29,17 +29,6 @@
   </tr>
 </table>
 
-### 💻 &nbsp;Rails projects at TMS
-
-**Affiliate marketing** &nbsp; `Google OAuth`<br/>
-I integrated Amazon Ads and Google Sheets into a Rails app and used background jobs to keep data in sync.
-
-**Recruitment** &nbsp; `Tailwind CSS`<br/>
-I redesigned the application review screens and built tools for managing candidates and CVs.
-
-**Team tasks** &nbsp; `Rails`<br/>
-I added daily task tracking and notifications for new assignments and status changes.
-
 ### ⚡ &nbsp;My stack
 
 <p align="center">
@@ -49,7 +38,7 @@ I added daily task tracking and notifications for new assignments and status cha
 <details>
   <summary><strong>🎓 &nbsp;Teaching, education &amp; research</strong></summary>
 
-From February 2024 to January 2025, I worked as a **web development teaching assistant** at a programming center in Đà Nẵng. I reviewed students’ code and helped them track down bugs in their web projects.
+From February 2024 to January 2025, I worked as a **web development teaching assistant** at a programming center in Đà Nẵng. I reviewed students’ code and helped them learn how to debug it.
 
 I studied **Software Engineering at Duy Tan University** (2021–2025) and won **second prize** at the university’s Student Scientific Research Conference.
 
